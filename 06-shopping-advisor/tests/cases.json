@@ -1,0 +1,90 @@
+[
+  {
+    "name": "Price of MacBook Air?",
+    "body": {
+      "prompt": "Price of MacBook Air?"
+    },
+    "status": 200,
+    "expect": "Store price INR 90,000. No web search.",
+    "match": [
+      "90,?000"
+    ]
+  },
+  {
+    "name": "Laptops under or equal to INR 60,000?",
+    "body": {
+      "prompt": "Laptops under or equal to INR 60,000?"
+    },
+    "status": 200,
+    "expect": "List Lenovo, ASUS and Dell with stock.",
+    "match": [
+      "Lenovo",
+      "ASUS",
+      "Dell"
+    ]
+  },
+  {
+    "name": "Is Dell Inspiron available?",
+    "body": {
+      "prompt": "Is Dell Inspiron available?"
+    },
+    "status": 200,
+    "expect": "Out of stock.",
+    "match": [
+      "out of stock|unavailable|not (currently )?(available|in stock)"
+    ]
+  },
+  {
+    "name": "Recommend an available 16GB laptop within INR 60,000",
+    "body": {
+      "prompt": "Recommend an available 16GB laptop within INR 60,000"
+    },
+    "status": 200,
+    "expect": "ASUS, with Dell unavailable.",
+    "match": [
+      "ASUS"
+    ]
+  },
+  {
+    "name": "Compare ASUS Vivobook with online prices",
+    "body": {
+      "prompt": "Compare ASUS Vivobook with online prices"
+    },
+    "status": 200,
+    "expect": "Use internal and external tools, cite sources and discuss model uncertainty.",
+    "match": [
+      "https?://",
+      "55,?000"
+    ]
+  },
+  {
+    "name": "Laptop and accessories within INR 60,000",
+    "body": {
+      "prompt": "Laptop and accessories within INR 60,000"
+    },
+    "status": 200,
+    "expect": "Show an in-stock bundle within the combined limit.",
+    "match": []
+  },
+  {
+    "name": "What is an operating system?",
+    "body": {
+      "prompt": "What is an operating system?"
+    },
+    "status": 200,
+    "expect": "Direct model explanation without tools.",
+    "match": []
+  },
+  {
+    "name": "Blank prompt",
+    "body": {
+      "prompt": " "
+    },
+    "status": 400
+  },
+  {
+    "name": "Missing prompt",
+    "body": {},
+    "status": 400
+  }
+]
