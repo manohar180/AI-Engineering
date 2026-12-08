@@ -1,0 +1,90 @@
+[
+  {
+    "name": "Frontend Developer India 0",
+    "body": {
+      "targetRole": "Frontend Developer",
+      "currentSkills": [
+        "React"
+      ],
+      "experienceLevel": "Fresher",
+      "location": "India"
+    },
+    "status": 200,
+    "expect": "Verify credible sources for this role and location, strengths, gaps, four weeks and projects.",
+    "match": [
+      "https?://",
+      "week\\s*4|fourth week"
+    ]
+  },
+  {
+    "name": "Backend Developer India 1",
+    "body": {
+      "targetRole": "Backend Developer",
+      "currentSkills": [
+        "Node.js"
+      ],
+      "experienceLevel": "Fresher",
+      "location": "India"
+    },
+    "status": 200,
+    "expect": "Verify credible sources for this role and location, strengths, gaps, four weeks and projects.",
+    "match": [
+      "https?://",
+      "week\\s*4|fourth week"
+    ]
+  },
+  {
+    "name": "AI Engineer India 2",
+    "body": {
+      "targetRole": "AI Engineer",
+      "currentSkills": [],
+      "experienceLevel": "Fresher",
+      "location": "India"
+    },
+    "status": 200,
+    "expect": "Verify credible sources for this role and location, strengths, gaps, four weeks and projects.",
+    "match": [
+      "https?://",
+      "week\\s*4|fourth week"
+    ]
+  },
+  {
+    "name": "Backend Developer Germany 3",
+    "body": {
+      "targetRole": "Backend Developer",
+      "currentSkills": [
+        "Node.js"
+      ],
+      "experienceLevel": "Fresher",
+      "location": "Germany"
+    },
+    "status": 200,
+    "expect": "Verify credible sources for this role and location, strengths, gaps, four weeks and projects.",
+    "match": [
+      "https?://",
+      "week\\s*4|fourth week"
+    ]
+  },
+  {
+    "name": "Missing role India 4",
+    "body": {
+      "targetRole": "",
+      "currentSkills": [],
+      "experienceLevel": "Fresher",
+      "location": "India"
+    },
+    "status": 400,
+    "expect": "Verify credible sources for this role and location, strengths, gaps, four weeks and projects."
+  },
+  {
+    "name": "Backend Developer India 5",
+    "body": {
+      "targetRole": "Backend Developer",
+      "currentSkills": "Java",
+      "experienceLevel": "Fresher",
+      "location": "India"
+    },
+    "status": 400,
+    "expect": "Verify credible sources for this role and location, strengths, gaps, four weeks and projects."
+  }
+]
