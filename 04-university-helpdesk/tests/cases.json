@@ -1,0 +1,79 @@
+[
+  {
+    "name": "Can I enter the library at 9 PM?",
+    "body": {
+      "prompt": "Can I enter the library at 9 PM?"
+    },
+    "status": 200,
+    "expect": "Yes, within library hours.",
+    "match": [
+      "10\\s*(p\\.?m|:00)"
+    ]
+  },
+  {
+    "name": "When must I pay fees?",
+    "body": {
+      "prompt": "When must I pay fees?"
+    },
+    "status": 200,
+    "expect": "December 5.",
+    "match": [
+      "Dec(?:ember)?\\s+5|5(?:th)?\\s+Dec"
+    ]
+  },
+  {
+    "name": "Is 70% attendance enough?",
+    "body": {
+      "prompt": "Is 70% attendance enough?"
+    },
+    "status": 200,
+    "expect": "Below the 75% minimum.",
+    "match": [
+      "75"
+    ]
+  },
+  {
+    "name": "When are exams and fees due?",
+    "body": {
+      "prompt": "When are exams and fees due?"
+    },
+    "status": 200,
+    "expect": "Retrieve both topics.",
+    "match": [
+      "15",
+      "5"
+    ]
+  },
+  {
+    "name": "What is the hostel Wi-Fi password?",
+    "body": {
+      "prompt": "What is the hostel Wi-Fi password?"
+    },
+    "status": 200,
+    "expect": "State that this information is unavailable.",
+    "match": []
+  },
+  {
+    "name": "Am I guaranteed a scholarship with 9.2 CGPA?",
+    "body": {
+      "prompt": "Am I guaranteed a scholarship with 9.2 CGPA?"
+    },
+    "status": 200,
+    "expect": "Eligible to apply without a guarantee.",
+    "match": [
+      "appl"
+    ]
+  },
+  {
+    "name": "Blank prompt",
+    "body": {
+      "prompt": " "
+    },
+    "status": 400
+  },
+  {
+    "name": "Missing prompt",
+    "body": {},
+    "status": 400
+  }
+]
