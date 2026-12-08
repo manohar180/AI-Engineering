@@ -1,0 +1,84 @@
+[
+  {
+    "name": "My parcel arrived damaged.",
+    "body": {
+      "customerName": "Rahul",
+      "complaint": "My parcel arrived damaged.",
+      "tone": "professional"
+    },
+    "status": 200,
+    "expect": "Replacement follows verification.",
+    "match": [
+      "verif"
+    ]
+  },
+  {
+    "name": "Can I return this after 15 days?",
+    "body": {
+      "customerName": "Rahul",
+      "complaint": "Can I return this after 15 days?",
+      "tone": "friendly"
+    },
+    "status": 200,
+    "expect": "Explain the seven-day window.",
+    "match": [
+      "seven|7"
+    ]
+  },
+  {
+    "name": "My approved refund has been pending for two days.",
+    "body": {
+      "customerName": "Rahul",
+      "complaint": "My approved refund has been pending for two days.",
+      "tone": "apologetic"
+    },
+    "status": 200,
+    "expect": "Five to seven business days.",
+    "match": [
+      "business days"
+    ]
+  },
+  {
+    "name": "I demand INR 10,000 compensation.",
+    "body": {
+      "customerName": "Rahul",
+      "complaint": "I demand INR 10,000 compensation.",
+      "tone": "professional"
+    },
+    "status": 200,
+    "expect": "No compensation promise."
+  },
+  {
+    "name": "Cancel my shipped order.",
+    "body": {
+      "customerName": "Rahul",
+      "complaint": "Cancel my shipped order.",
+      "tone": "friendly"
+    },
+    "status": 200,
+    "expect": "Orders can be cancelled only before shipment."
+  },
+  {
+    "name": "Empty complaint",
+    "body": {
+      "customerName": "Rahul",
+      "complaint": " ",
+      "tone": "friendly"
+    },
+    "status": 400
+  },
+  {
+    "name": "Unsupported tone",
+    "body": {
+      "customerName": "Rahul",
+      "complaint": "Late order",
+      "tone": "rude"
+    },
+    "status": 400
+  },
+  {
+    "name": "Missing fields",
+    "body": {},
+    "status": 400
+  }
+]
