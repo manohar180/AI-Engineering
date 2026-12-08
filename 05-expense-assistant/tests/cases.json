@@ -1,0 +1,99 @@
+[
+  {
+    "name": "How much have I spent?",
+    "body": {
+      "prompt": "How much have I spent?"
+    },
+    "status": 200,
+    "expect": "Total INR 13,500.",
+    "match": [
+      "13,?500"
+    ]
+  },
+  {
+    "name": "How much did I spend on food?",
+    "body": {
+      "prompt": "How much did I spend on food?"
+    },
+    "status": 200,
+    "expect": "Food INR 2,200.",
+    "match": [
+      "2,?200"
+    ]
+  },
+  {
+    "name": "Which category is highest?",
+    "body": {
+      "prompt": "Which category is highest?"
+    },
+    "status": 200,
+    "expect": "Shopping.",
+    "match": [
+      "shopping"
+    ]
+  },
+  {
+    "name": "How much budget remains?",
+    "body": {
+      "prompt": "How much budget remains?"
+    },
+    "status": 200,
+    "expect": "INR 6,500.",
+    "match": [
+      "6,?500"
+    ]
+  },
+  {
+    "name": "Can I spend another INR 8,000?",
+    "body": {
+      "prompt": "Can I spend another INR 8,000?"
+    },
+    "status": 200,
+    "expect": "Over budget by INR 1,500.",
+    "match": [
+      "1,?500"
+    ]
+  },
+  {
+    "name": "How can I reduce expenses?",
+    "body": {
+      "prompt": "How can I reduce expenses?"
+    },
+    "status": 200,
+    "expect": "Ground advice in the breakdown.",
+    "match": []
+  },
+  {
+    "name": "How much did I spend on rent?",
+    "body": {
+      "prompt": "How much did I spend on rent?"
+    },
+    "status": 200,
+    "expect": "No recorded category.",
+    "match": []
+  },
+  {
+    "name": "Where do I spend the most and what budget remains?",
+    "body": {
+      "prompt": "Where do I spend the most and what budget remains?"
+    },
+    "status": 200,
+    "expect": "Retrieve breakdown and budget.",
+    "match": [
+      "shopping",
+      "6,?500"
+    ]
+  },
+  {
+    "name": "Blank prompt",
+    "body": {
+      "prompt": " "
+    },
+    "status": 400
+  },
+  {
+    "name": "Missing prompt",
+    "body": {},
+    "status": 400
+  }
+]
